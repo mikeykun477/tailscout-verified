@@ -30,12 +30,11 @@ async function main() {
   const prev: string = ev.audit?.lastHash ?? "0".repeat(64);
   const payloadObj = {
     v: 1,
-    agent: "tailscout-verified",
-    tokenId: ev.cis8004?.tokenId ?? null,
-    briefId: brief.briefId,
-    sha256: hash,
-    prev,
-    ts: new Date().toISOString(),
+    a: "tailscout-verified",
+    t: Number(ev.cis8004?.tokenId ?? 0),
+    b: brief.briefId,
+    h: hash,
+    p: prev,
   };
   const payloadBytes = Buffer.from(JSON.stringify(payloadObj), "utf8");
   console.log("payload bytes:", payloadBytes.length);

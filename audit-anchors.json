@@ -1,0 +1,19 @@
+[
+  {
+    "briefId": "tailscout-2026-12-02-troll",
+    "sha256": "ef25f012905095ffd918b59d5f32f647c22495f8439ec52e0b3b8cb1b6368ce6",
+    "prev": "0000000000000000000000000000000000000000000000000000000000000000",
+    "tx": "71835bc16dcde5afceda62081419c1dd1815b113493c28c1d72c63a68e0be58f",
+    "explorer": "https://ccdexplorer.io/testnet/transaction/71835bc16dcde5afceda62081419c1dd1815b113493c28c1d72c63a68e0be58f",
+    "sender": "3LM3nx8mT2T3csa6Q8wXoJxLQoWHBT8RxWU7N7dEfPZajuwwus",
+    "payload": {
+      "v": 1,
+      "a": "tailscout-verified",
+      "t": 1994,
+      "b": "tailscout-2026-12-02-troll",
+      "h": "ef25f012905095ffd918b59d5f32f647c22495f8439ec52e0b3b8cb1b6368ce6",
+      "p": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "anchoredAt": "2026-12-08T01:07:04.782Z"
+  }
+]

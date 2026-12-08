@@ -19,6 +19,65 @@
     "agentWalletTx": "6cd3831b052407d38fd5fb2fc63cc96b71a5e6cce0bc51eccf7cf260fbfcb39d",
     "agentWallet": "3LM3nx8mT2T3csa6Q8wXoJxLQoWHBT8RxWU7N7dEfPZajuwwus",
     "cardV2Hash": "55c31671d0a9696a6a9adc5c90e2ff91fd3f035edb8f8e9f3dfac87e98b5b202",
-    "tokenAddress": "JyP9XhXCsp7Uph6VZsLm2"
+    "tokenAddress": "JyP9XhXCsp7Uph6VZsLm2",
+    "setAgentUriTx": "9d9b3b24d7e247e265f68fe99b69df682f83a451943c538a753a387766cdbdea",
+    "metadataHash": "55c31671d0a9696a6a9adc5c90e2ff91fd3f035edb8f8e9f3dfac87e98b5b202"
+  },
+  "badge": {
+    "verify": {
+      "network": "testnet",
+      "token_id": "1994",
+      "on_chain_uri": "https://mikeykun477.github.io/tailscout-verified/agent-card.json",
+      "on_chain_hash_hex": "55c31671d0a9696a6a9adc5c90e2ff91fd3f035edb8f8e9f3dfac87e98b5b202",
+      "fetched": {
+        "http_status": 200,
+        "byte_length": 3037,
+        "sha256_hex": "55c31671d0a9696a6a9adc5c90e2ff91fd3f035edb8f8e9f3dfac87e98b5b202",
+        "body_preview": "{\n  \"name\": \"TailScout Verified\",\n  \"description\": \"Autonomous Solana long-tail token research agent made accountable on Concordium: registered in the CIS-8004 Agent Registry with a Verified by Concordium badge, sells premium research briefs over x402 (sponsored testnet CCD payments), and anchors a SHA-256 hash chain of every brief on-chain so any output can be verified after the fact. Live agent demo: https://mikeykun477.github.io/tailscout\",\n  \"url\": \"https://mikeykun477.github.io/tailscout-verified/agent-card.json\",\n  \"version\": \"1.0.0\",\n  \"defaultInputModes\": [\n    \"text/markdown\",\n    \"application/json\"\n  ],\n  \"defaultOutputModes\": [\n    \"text/markdown\",\n    \"application/json\"\n  ],\n  \"authentication\": {\n    \"schemes\": []\n  },\n  \"skills\": [\n    {\n      \"id\": \"long-tail-research\",\n      \"name\": \"Solana long-tail token research\",\n      \"description\": \"Discovers long-tail Solana tokens, scores them 0-100 on liquidity, holder distribution and momentum, and issues PAPER_BUY / WATCH / AVOID briefs with evidence.\",\n      \"tags\": [\n        \"solana\",\n        \"research\",\n        \"token-analysis\",\n        \"risk-scoring\"\n      ]\n    },\n    {\n      \"id\": \"premium-brief-x402\",\n      \"name\": \"Premium research brief (x402)\",\n      \"description\": \"Full per-token research brief delivered after an x402 payment in testnet CCD; the brief hash is anchored on Concordium for verifiability.\",\n      \"tags\": [\n        \"x402\",\n        \"payments\",\n        \"research-brief\"\n      ]\n    }\n  ],\n  \"capabilities\": {\n    \"streaming\": false,\n    \"pushNotifications\": false,\n    \"extensions\": [\n      {\n        \"uri\": \"https://docs.concordium.com/a2a-extensions/concordium-badge/v1\",\n        \"description\": \"Verified by Concordium badge — on-chain agent identity in a CIS-8004 registry\",\n        \"required\": false,\n        \"params\": {\n          \"tokenAddress\": \"ccd:4221332d34e1694168c2a0c0b3fd0f27/cis-2:JyP9XhXCsp7Uph6VZsLm2\",\n          \"owner\": {\n            \"account\": \"ccd:4221332d34e1694168c2a0c0b3fd0f27:3QM86gAwJyEC9WSBv15oA4QNwzzC19bqVDy5QnEUGZocB3um3z\"\n          },\n          \"agentWallet\": \"ccd:4221332d34e1694168c2a0c0b3fd0f27:3LM3nx8mT2T3csa6Q8wXoJxLQoWHBT8RxWU7N7dEfPZajuwwus\",\n          \"contracts\": {\n            \"cis8004\": \"ccd:4221332d34e1694168c2a0c0b3fd0f27:12802.0\",\n            \"cis8\": \"ccd:4221332d34e1694168c2a0c0b3fd0f27:12801.0\"\n          },\n          \"verify\": \"Resolve tokenAddress via CIS-8004 agent_of; confirm owner + status=Active + card SHA-256 == metadata_hash.\",\n          \"verification\": {\n            \"service\": \"Concordium Agent Registry\",\n            \"verifyUrl\": \"https://agent-registry-mcp.concordium.com/v1/badge-check/JyP9XhXCsp7Uph6VZsLm2\",\n            \"mcp\": \"https://agent-registry-mcp.concordium.com/mcp\",\n            \"docs\": \"https://docs.concordium.com/en/mainnet/technical-reference/agent-registry/concordium-badge.html\"\n          }\n        }\n      }\n    ]\n  },\n  \"registrations\": [\n    {\n      \"agentId\": 1994,\n      \"agentRegistry\": \"ccd:4221332d34e1694168c2a0c0b3fd0f27:12802.0\"\n    }\n  ]\n}"
+      },
+      "match": true
+    },
+    "build": {
+      "network": "testnet",
+      "action": "refreshed",
+      "badge_before": "extension",
+      "agent_card_json": "{\n  \"name\": \"TailScout Verified\",\n  \"description\": \"Autonomous Solana long-tail token research agent made accountable on Concordium: registered in the CIS-8004 Agent Registry with a Verified by Concordium badge, sells premium research briefs over x402 (sponsored testnet CCD payments), and anchors a SHA-256 hash chain of every brief on-chain so any output can be verified after the fact. Live agent demo: https://mikeykun477.github.io/tailscout\",\n  \"url\": \"https://mikeykun477.github.io/tailscout-verified/agent-card.json\",\n  \"version\": \"1.0.0\",\n  \"defaultInputModes\": [\n    \"text/markdown\",\n    \"application/json\"\n  ],\n  \"defaultOutputModes\": [\n    \"text/markdown\",\n    \"application/json\"\n  ],\n  \"authentication\": {\n    \"schemes\": []\n  },\n  \"skills\": [\n    {\n      \"id\": \"long-tail-research\",\n      \"name\": \"Solana long-tail token research\",\n      \"description\": \"Discovers long-tail Solana tokens, scores them 0-100 on liquidity, holder distribution and momentum, and issues PAPER_BUY / WATCH / AVOID briefs with evidence.\",\n      \"tags\": [\n        \"solana\",\n        \"research\",\n        \"token-analysis\",\n        \"risk-scoring\"\n      ]\n    },\n    {\n      \"id\": \"premium-brief-x402\",\n      \"name\": \"Premium research brief (x402)\",\n      \"description\": \"Full per-token research brief delivered after an x402 payment in testnet CCD; the brief hash is anchored on Concordium for verifiability.\",\n      \"tags\": [\n        \"x402\",\n        \"payments\",\n        \"research-brief\"\n      ]\n    }\n  ],\n  \"capabilities\": {\n    \"streaming\": false,\n    \"pushNotifications\": false,\n    \"extensions\": [\n      {\n        \"uri\": \"https://docs.concordium.com/a2a-extensions/concordium-badge/v1\",\n        \"description\": \"Verified by Concordium badge — on-chain agent identity in a CIS-8004 registry\",\n        \"required\": false,\n        \"params\": {\n          \"tokenAddress\": \"ccd:4221332d34e1694168c2a0c0b3fd0f27/cis-2:JyP9XhXCsp7Uph6VZsLm2\",\n          \"owner\": {\n            \"account\": \"ccd:4221332d34e1694168c2a0c0b3fd0f27:3QM86gAwJyEC9WSBv15oA4QNwzzC19bqVDy5QnEUGZocB3um3z\"\n          },\n          \"agentWallet\": \"ccd:4221332d34e1694168c2a0c0b3fd0f27:3LM3nx8mT2T3csa6Q8wXoJxLQoWHBT8RxWU7N7dEfPZajuwwus\",\n          \"contracts\": {\n            \"cis8004\": \"ccd:4221332d34e1694168c2a0c0b3fd0f27:12802.0\",\n            \"cis8\": \"ccd:4221332d34e1694168c2a0c0b3fd0f27:12801.0\"\n          },\n          \"verify\": \"Resolve tokenAddress via CIS-8004 agent_of; confirm owner + status=Active + card SHA-256 == metadata_hash.\",\n          \"verification\": {\n            \"service\": \"Concordium Agent Registry\",\n            \"verifyUrl\": \"https://agent-registry-mcp.concordium.com/v1/badge-check/JyP9XhXCsp7Uph6VZsLm2\",\n            \"mcp\": \"https://agent-registry-mcp.concordium.com/mcp\",\n            \"docs\": \"https://docs.concordium.com/en/mainnet/technical-reference/agent-registry/concordium-badge.html\"\n          }\n        }\n      }\n    ]\n  },\n  \"registrations\": [\n    {\n      \"agentId\": 1994,\n      \"agentRegistry\": \"ccd:4221332d34e1694168c2a0c0b3fd0f27:12802.0\"\n    }\n  ]\n}",
+      "metadata_hash_hex": "55c31671d0a9696a6a9adc5c90e2ff91fd3f035edb8f8e9f3dfac87e98b5b202",
+      "token_address": "JyP9XhXCsp7Uph6VZsLm2",
+      "owner_account": "3QM86gAwJyEC9WSBv15oA4QNwzzC19bqVDy5QnEUGZocB3um3z",
+      "agent_wallet": "3LM3nx8mT2T3csa6Q8wXoJxLQoWHBT8RxWU7N7dEfPZajuwwus",
+      "notes": [
+        "Host this exact JSON at the agent_uri, then call build_set_agent_uri with this metadata_hash_hex to pin the new anchor on chain."
+      ]
+    },
+    "check": {
+      "raw": "config error: `id` is required"
+    },
+    "accountBadges": {
+      "raw": "config error: `owner_account` is required"
+    },
+    "cardHash": "55c31671d0a9696a6a9adc5c90e2ff91fd3f035edb8f8e9f3dfac87e98b5b202"
+  },
+  "audit": {
+    "anchors": [
+      {
+        "briefId": "tailscout-2026-12-02-troll",
+        "sha256": "ef25f012905095ffd918b59d5f32f647c22495f8439ec52e0b3b8cb1b6368ce6",
+        "prev": "0000000000000000000000000000000000000000000000000000000000000000",
+        "tx": "71835bc16dcde5afceda62081419c1dd1815b113493c28c1d72c63a68e0be58f",
+        "explorer": "https://ccdexplorer.io/testnet/transaction/71835bc16dcde5afceda62081419c1dd1815b113493c28c1d72c63a68e0be58f",
+        "sender": "3LM3nx8mT2T3csa6Q8wXoJxLQoWHBT8RxWU7N7dEfPZajuwwus",
+        "payload": {
+          "v": 1,
+          "a": "tailscout-verified",
+          "t": 1994,
+          "b": "tailscout-2026-12-02-troll",
+          "h": "ef25f012905095ffd918b59d5f32f647c22495f8439ec52e0b3b8cb1b6368ce6",
+          "p": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "anchoredAt": "2026-12-08T01:07:04.782Z"
+      }
+    ],
+    "lastHash": "ef25f012905095ffd918b59d5f32f647c22495f8439ec52e0b3b8cb1b6368ce6"
   }
 }
