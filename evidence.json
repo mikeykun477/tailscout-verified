@@ -1,0 +1,24 @@
+{
+  "cis8": {
+    "tx": "7e4321d70f58692977576014b4a60920a061a2383424b4438bef84d42d872d1d",
+    "explorer": "https://ccdexplorer.io/testnet/transaction/7e4321d70f58692977576014b4a60920a061a2383424b4438bef84d42d872d1d",
+    "contract": "<12801,0>",
+    "solanaWallet": "BA294FXRmLAGHfyr287TTkgVSdu4pM4o4NGBNAAmhp4x",
+    "namespace": "solana:mainnet",
+    "keyType": "ed25519",
+    "proofScheme": "solana-ed25519",
+    "publicKeyHex": "96e4626183aa55382c5ec253e1cd1eed6bddf0420a68e9b451f59a6648c412e1"
+  },
+  "cis8004": {
+    "registerTx": "a4044721c6865335cb26c814cb680c392f7452f0ad3f4945bbb262024adab229",
+    "explorer": "https://ccdexplorer.io/testnet/transaction/a4044721c6865335cb26c814cb680c392f7452f0ad3f4945bbb262024adab229",
+    "contract": "<12802,0>",
+    "agentUri": "https://mikeykun477.github.io/tailscout-verified/agent-card.json",
+    "tokenId": "1994",
+    "externalReferenceTx": "19186c617055636e046d51724bd19e63ec615f10566eeae5be71e8598b866402",
+    "agentWalletTx": "6cd3831b052407d38fd5fb2fc63cc96b71a5e6cce0bc51eccf7cf260fbfcb39d",
+    "agentWallet": "3LM3nx8mT2T3csa6Q8wXoJxLQoWHBT8RxWU7N7dEfPZajuwwus",
+    "cardV2Hash": "55c31671d0a9696a6a9adc5c90e2ff91fd3f035edb8f8e9f3dfac87e98b5b202",
+    "tokenAddress": "JyP9XhXCsp7Uph6VZsLm2"
+  }
+}
