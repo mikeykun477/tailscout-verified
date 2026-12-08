@@ -43,6 +43,9 @@ async function main() {
   if (localHash !== liveHash) throw new Error("live badge card differs — Pages pending");
 
   const client = await connectMcp();
+  if (localHash === loadEvidence().cis8004.metadataHash) {
+    console.log("hash already pinned on-chain — skipping re-pin");
+  } else {
   const built = await callTool(client, "build_set_agent_uri", {
     token_id: tokenId,
     agent_uri: AGENT_URI,
@@ -61,6 +64,7 @@ async function main() {
   });
   console.log("badge pin tx type:", (r.summary as any)?.summary?.transactionType);
   saveEvidence({ badge: { ...loadEvidence().badge, pinTx: r.txHash } });
+  }
 
   const verify = await callTool(client, "verify_agent_card", { token_id: tokenId, network: "testnet" });
   console.log("verify_agent_card:", safe(verify).slice(0, 700));

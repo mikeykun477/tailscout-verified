@@ -51,12 +51,102 @@
       ]
     },
     "check": {
-      "raw": "config error: `id` is required"
+      "token_id": 1994,
+      "token_address": "JyP9XhXCsp7Uph6VZsLm2",
+      "agent_uri": "https://mikeykun477.github.io/tailscout-verified/agent-card.json",
+      "http_status": 200,
+      "card_sha256": "55c31671d0a9696a6a9adc5c90e2ff91fd3f035edb8f8e9f3dfac87e98b5b202",
+      "on_chain": {
+        "owner_account": "3QM86gAwJyEC9WSBv15oA4QNwzzC19bqVDy5QnEUGZocB3um3z",
+        "status": "Active",
+        "agent_uri": "https://mikeykun477.github.io/tailscout-verified/agent-card.json",
+        "metadata_hash_hex": "55c31671d0a9696a6a9adc5c90e2ff91fd3f035edb8f8e9f3dfac87e98b5b202"
+      },
+      "checks": {
+        "on_chain_agent_found": true,
+        "status_active": true,
+        "has_agent_uri": true,
+        "card_fetched": true,
+        "hash_matches_on_chain": true,
+        "badge_present": true,
+        "badge_embedding": "extension",
+        "badge_well_formed": true,
+        "token_address_matches": true,
+        "owner_matches": true,
+        "contracts_match": true,
+        "verify_present": true,
+        "extension_conformant": true,
+        "verification_present": true,
+        "verify_url_matches": true
+      },
+      "badge_valid": true,
+      "issues": [],
+      "network": "testnet",
+      "expected": {
+        "chain": "ccd:4221332d34e1694168c2a0c0b3fd0f27",
+        "contracts": {
+          "cis8004": "12802,0",
+          "cis8": "12801,0"
+        }
+      }
     },
     "accountBadges": {
-      "raw": "config error: `owner_account` is required"
+      "network": "testnet",
+      "account": "3QM86gAwJyEC9WSBv15oA4QNwzzC19bqVDy5QnEUGZocB3um3z",
+      "agent_count": 1,
+      "summary": {
+        "valid": 1,
+        "invalid": 0
+      },
+      "expected": {
+        "extension_uri": "https://docs.concordium.com/a2a-extensions/concordium-badge/v1",
+        "tokenAddress_format": "ccd:4221332d34e1694168c2a0c0b3fd0f27/cis-2:<base58>",
+        "owner_account_format": "ccd:4221332d34e1694168c2a0c0b3fd0f273809612cb13d000d5c2e00e85f50f796:<account>",
+        "contracts": {
+          "cis8004": "ccd:4221332d34e1694168c2a0c0b3fd0f273809612cb13d000d5c2e00e85f50f796:12802.0",
+          "cis8": "ccd:4221332d34e1694168c2a0c0b3fd0f273809612cb13d000d5c2e00e85f50f796:12801.0"
+        }
+      },
+      "agents": [
+        {
+          "token_id": 1994,
+          "token_address": "JyP9XhXCsp7Uph6VZsLm2",
+          "agent_uri": "https://mikeykun477.github.io/tailscout-verified/agent-card.json",
+          "http_status": 200,
+          "card_sha256": "55c31671d0a9696a6a9adc5c90e2ff91fd3f035edb8f8e9f3dfac87e98b5b202",
+          "on_chain": {
+            "owner_account": "3QM86gAwJyEC9WSBv15oA4QNwzzC19bqVDy5QnEUGZocB3um3z",
+            "status": "Active",
+            "agent_uri": "https://mikeykun477.github.io/tailscout-verified/agent-card.json",
+            "metadata_hash_hex": "55c31671d0a9696a6a9adc5c90e2ff91fd3f035edb8f8e9f3dfac87e98b5b202"
+          },
+          "checks": {
+            "on_chain_agent_found": true,
+            "status_active": true,
+            "has_agent_uri": true,
+            "card_fetched": true,
+            "hash_matches_on_chain": true,
+            "badge_present": true,
+            "badge_embedding": "extension",
+            "badge_well_formed": true,
+            "token_address_matches": true,
+            "owner_matches": true,
+            "contracts_match": true,
+            "verify_present": true,
+            "extension_conformant": true,
+            "verification_present": true,
+            "verify_url_matches": true
+          },
+          "badge_valid": true,
+          "issues": []
+        }
+      ]
     },
-    "cardHash": "55c31671d0a9696a6a9adc5c90e2ff91fd3f035edb8f8e9f3dfac87e98b5b202"
+    "cardHash": "55c31671d0a9696a6a9adc5c90e2ff91fd3f035edb8f8e9f3dfac87e98b5b202",
+    "badgeJson": {
+      "raw": "config error: `token_address` is required"
+    },
+    "restCheck": "{\"token_id\":1994,\"token_address\":\"JyP9XhXCsp7Uph6VZsLm2\",\"agent_uri\":\"https://mikeykun477.github.io/tailscout-verified/agent-card.json\",\"http_status\":200,\"card_sha256\":\"55c31671d0a9696a6a9adc5c90e2ff91fd3f035edb8f8e9f3dfac87e98b5b202\",\"on_chain\":{\"owner_account\":\"3QM86gAwJyEC9WSBv15oA4QNwzzC19bqVDy5QnEUGZocB3um3z\",\"status\":\"Active\",\"agent_uri\":\"https://mikeykun477.github.io/tailscout-verified/agent-card.json\",\"metadata_hash_hex\":\"55c31671d0a9696a6a9adc5c90e2ff91fd3f035edb8f8e9f3dfac87e98b5b202\"},\"checks\":{\"on_chain_agent_found\":true,\"status_active\":true,\"has_agent_uri\":true,\"card_fetched\":true,\"hash_matches_on_chain\":true,\"badge_present\":true,\"badge_embedding\":\"extension\",\"badge_well_formed\":true,\"token_address_matches\":true,\"owner_matches\":true,\"contracts_match\":true,\"verify_present\":true,\"extension_conformant\":true,\"verification_present\":true,\"verify_url_matches\":true},\"badge_valid\":true,\"issues\":[],\"network\":\"testnet\",\"expected\":{\"chain\":\"ccd:4221332d34e1694168c2a0c0b3fd0f27\",\"contracts\":{\"cis8004\":\"12802,0\",\"cis8\":\"12801,0\"}}}"
   },
   "audit": {
     "anchors": [
@@ -79,5 +169,31 @@
       }
     ],
     "lastHash": "ef25f012905095ffd918b59d5f32f647c22495f8439ec52e0b3b8cb1b6368ce6"
+  },
+  "buyerAgent": {
+    "registerTx": "04cfd00080e13a6ed1fd9f158d5cdf785a49a4ff9bbe043802e098602937aa8d",
+    "tokenId": "1995",
+    "agentUri": "https://mikeykun477.github.io/tailscout-verified/buyer-card.json",
+    "cardV2Hash": "e2eefc937b3c9ae4ffc8967407145d1619b67c6cf7acc1703d66cf10db5aeded",
+    "tokenAddress": "JyP9XicgoqcQepLJvguG3"
+  },
+  "x402": {
+    "paymentTx": "2aa669e177ee820306ae63a909e4f8a171a9678d0968d153f4dd4e06ca0418b2",
+    "explorer": "https://ccdexplorer.io/testnet/transaction/2aa669e177ee820306ae63a909e4f8a171a9678d0968d153f4dd4e06ca0418b2",
+    "amount": "1 CCD (1000000 microCCD)",
+    "network": "ccd:4221332d34e1694168c2a0c0b3fd0f27",
+    "scheme": "exact (V1 sponsored)",
+    "buyer": "3xwfN78C4qPzbVWT6G9kgG9W3Sx5qTdGiGb2ak3gjbDcujszgD",
+    "sponsor": "3nybGK1FR8YoJDXzdSm65ecRrkAdDxrEHX7hGqaQyE4WHLtQbE",
+    "payTo": "3LM3nx8mT2T3csa6Q8wXoJxLQoWHBT8RxWU7N7dEfPZajuwwus",
+    "briefId": "tailscout-2026-12-02-troll",
+    "briefSha256": "ef25f012905095ffd918b59d5f32f647c22495f8439ec52e0b3b8cb1b6368ce6",
+    "badgeGate": "off for first payment (REQUIRE_BADGE=0); gated demo follows buyer registration"
+  },
+  "accounts": {
+    "owner": "3QM86gAwJyEC9WSBv15oA4QNwzzC19bqVDy5QnEUGZocB3um3z",
+    "sponsor": "3nybGK1FR8YoJDXzdSm65ecRrkAdDxrEHX7hGqaQyE4WHLtQbE",
+    "buyer": "3xwfN78C4qPzbVWT6G9kgG9W3Sx5qTdGiGb2ak3gjbDcujszgD",
+    "merchant": "3LM3nx8mT2T3csa6Q8wXoJxLQoWHBT8RxWU7N7dEfPZajuwwus"
   }
 }

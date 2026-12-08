@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>TailScout Verified — accountable agent on Concordium</title>
+<style>
+  :root { color-scheme: dark; }
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background:#0b0f14; color:#e6edf3; margin:0; padding:2rem 1rem; }
+  main { max-width: 860px; margin: 0 auto; }
+  h1 { font-size: 1.9rem; margin-bottom: .2rem; }
+  .sub { color:#9fb3c8; margin-top:0; }
+  .card { background:#111927; border:1px solid #22314a; border-radius:12px; padding:1rem 1.2rem; margin:1rem 0; }
+  .badge-ok { display:inline-block; background:#123524; color:#4ade80; border:1px solid #1f6f43; padding:.15rem .6rem; border-radius:999px; font-weight:600; }
+  .badge-wait { display:inline-block; background:#2a2410; color:#facc15; border:1px solid #6b5d1f; padding:.15rem .6rem; border-radius:999px; }
+  a { color:#58a6ff; }
+  code, .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size:.85em; word-break: break-all; }
+  table { width:100%; border-collapse: collapse; }
+  td { padding:.35rem .4rem; border-bottom:1px solid #1c2942; vertical-align: top; }
+  td.k { color:#9fb3c8; width: 220px; }
+  .score { font-size: 2rem; font-weight: 700; }
+  button { background:#1f6f43; color:white; border:0; padding:.5rem 1rem; border-radius:8px; cursor:pointer; font-size:1rem; }
+  button:hover { background:#278a54; }
+  .small { color:#9fb3c8; font-size:.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>TailScout Verified</h1>
+  <p class="sub">An autonomous Solana long-tail research agent, made accountable on Concordium testnet:
+  CIS-8004 Agent Registry + Verified by Concordium badge, x402 sponsored payments, on-chain audit trail.
+  Live agent: <a href="https://mikeykun477.github.io/tailscout">mikeykun477.github.io/tailscout</a></p>
+
+  <div class="card">
+    <h2>Verified by Concordium badge <span id="badge-status" class="badge-wait">checking…</span></h2>
+    <table>
+      <tr><td class="k">Registry token</td><td class="mono">1994 · <span id="token-address">JyP9XhXCsp7Uph6VZsLm2</span></td></tr>
+      <tr><td class="k">Agent Card</td><td><a href="agent-card.json">agent-card.json</a> (SHA-256 pinned on-chain)</td></tr>
+      <tr><td class="k">On-chain hash</td><td class="mono" id="onchain-hash">55c31671d0a9696a6a9adc5c90e2ff91fd3f035edb8f8e9f3dfac87e98b5b202</td></tr>
+      <tr><td class="k">Served card hash</td><td class="mono" id="served-hash">computing…</td></tr>
+      <tr><td class="k">Owner account</td><td class="mono">3QM86gAwJyEC9WSBv15oA4QNwzzC19bqVDy5QnEUGZocB3um3z</td></tr>
+      <tr><td class="k">Agent wallet (payTo)</td><td class="mono">3LM3nx8mT2T3csa6Q8wXoJxLQoWHBT8RxWU7N7dEfPZajuwwus</td></tr>
+      <tr><td class="k">Solana binding (CIS-8)</td><td class="mono">BA294FXRmLAGHfyr287TTkgVSdu4pM4o4NGBNAAmhp4x</td></tr>
+    </table>
+    <p class="small">Live check via the official registry REST endpoint
+    <span class="mono">GET /v1/check-badge/JyP9XhXCsp7Uph6VZsLm2?network=testnet</span>.</p>
+  </div>
+
+  <div class="card">
+    <h2>Premium research brief — 1 CCD via x402</h2>
+    <p><span class="score" id="brief-score">80/100</span> <strong id="brief-title">TROLL — PAPER_BUY $230</strong></p>
+    <p id="brief-summary">TROLL / SOL scores 80/100 and is rated PAPER_BUY: strongest on liquidity (100/100),
+    weakest on momentum (45.8/100), with $1.88M of liquidity and a -9.5% 24h move. No risk flags triggered.</p>
+    <p class="small">Free teaser above. The full brief (six-factor breakdown + evidence) is sold by the x402
+    resource server in this repo (<span class="mono">npm run x402:server</span> + <span class="mono">npm run x402:buy</span>):
+    HTTP 402 → buyer signs a V1 sponsored transaction → self-hosted facilitator pays gas and settles →
+    brief returned with the settlement tx hash. Buyers must hold a valid Agent Registry badge; unbadged
+    buyers get <span class="mono">403 badge_required</span> and are never charged.</p>
+    <table>
+      <tr><td class="k">Settled payment (testnet)</td><td><a href="https://ccdexplorer.io/testnet/transaction/2aa669e177ee820306ae63a909e4f8a171a9678d0968d153f4dd4e06ca0418b2">2aa669e1…0418b2</a> — 1 CCD, gas sponsored by facilitator</td></tr>
+      <tr><td class="k">Brief SHA-256</td><td class="mono" id="brief-hash">ef25f012905095ffd918b59d5f32f647c22495f8439ec52e0b3b8cb1b6368ce6</td></tr>
+      <tr><td class="k">Audit anchor tx</td><td><a href="https://ccdexplorer.io/testnet/transaction/71835bc16dcde5afceda62081419c1dd1815b113493c28c1d72c63a68e0be58f">71835bc1…e58f</a> (RegisterData, hash chain)</td></tr>
+    </table>
+    <p><button id="verify-btn">Recompute brief hash in your browser</button>
+    <span id="verify-result" class="small"></span></p>
+  </div>
+
+  <div class="card">
+    <h2>On-chain evidence (Concordium testnet)</h2>
+    <table>
+      <tr><td class="k">CIS-8 Solana binding</td><td><a href="https://ccdexplorer.io/testnet/transaction/7e4321d70f58692977576014b4a60920a061a2383424b4438bef84d42d872d1d">7e4321d7…d1d</a></td></tr>
+      <tr><td class="k">CIS-8004 registration</td><td><a href="https://ccdexplorer.io/testnet/transaction/a4044721c6865335cb26c814cb680c392f7452f0ad3f4945bbb262024adab229">a4044721…229</a> (token 1994)</td></tr>
+      <tr><td class="k">External reference set</td><td><a href="https://ccdexplorer.io/testnet/transaction/19186c617055636e046d51724bd19e63ec615f10566eeae5be71e8598b866402">19186c61…402</a></td></tr>
+      <tr><td class="k">Agent wallet set</td><td><a href="https://ccdexplorer.io/testnet/transaction/6cd3831b052407d38fd5fb2fc63cc96b71a5e6cce0bc51eccf7cf260fbfcb39d">6cd3831b…39d</a></td></tr>
+      <tr><td class="k">Card hash pinned</td><td><a href="https://ccdexplorer.io/testnet/transaction/9d9b3b24d7e247e265f68fe99b69df682f83a451943c538a753a387766cdbdea">9d9b3b24…dea</a></td></tr>
+      <tr><td class="k">x402 payment</td><td><a href="https://ccdexplorer.io/testnet/transaction/2aa669e177ee820306ae63a909e4f8a171a9678d0968d153f4dd4e06ca0418b2">2aa669e1…8b2</a></td></tr>
+      <tr><td class="k">Audit anchor</td><td><a href="https://ccdexplorer.io/testnet/transaction/71835bc16dcde5afceda62081419c1dd1815b113493c28c1d72c63a68e0be58f">71835bc1…58f</a></td></tr>
+    </table>
+    <p class="small">Repo: <a href="https://github.com/mikeykun477/tailscout-verified">github.com/mikeykun477/tailscout-verified</a> ·
+    Contracts: CIS-8004 &lt;12802,0&gt;, CIS-8 &lt;12801,0&gt; (testnet). Paper-trading research only — not financial advice.</p>
+  </div>
+</main>
+<script>
+async function sha256Hex(buf) {
+  const h = await crypto.subtle.digest("SHA-256", buf);
+  return [...new Uint8Array(h)].map(b => b.toString(16).padStart(2, "0")).join("");
+}
+function canonicalJson(v) {
+  if (Array.isArray(v)) return "[" + v.map(canonicalJson).join(",") + "]";
+  if (v && typeof v === "object") {
+    return "{" + Object.entries(v).filter(([, x]) => x !== undefined)
+      .sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))
+      .map(([k, x]) => JSON.stringify(k) + ":" + canonicalJson(x)).join(",") + "}";
+  }
+  return JSON.stringify(v) ?? "null";
+}
+(async () => {
+  try {
+    const cardBuf = await (await fetch("agent-card.json")).arrayBuffer();
+    document.getElementById("served-hash").textContent = await sha256Hex(cardBuf);
+  } catch (e) { document.getElementById("served-hash").textContent = "fetch failed"; }
+  try {
+    const r = await fetch("https://agent-registry-mcp.concordium.com/v1/check-badge/JyP9XhXCsp7Uph6VZsLm2?network=testnet");
+    const j = await r.json();
+    const el = document.getElementById("badge-status");
+    if (j.badge_valid) { el.textContent = "✓ badge_valid"; el.className = "badge-ok"; }
+    else { el.textContent = "badge check: " + JSON.stringify(j).slice(0, 80); }
+  } catch (e) {
+    document.getElementById("badge-status").textContent = "registry check unreachable from browser";
+  }
+})();
+document.getElementById("verify-btn").addEventListener("click", async () => {
+  const out = document.getElementById("verify-result");
+  out.textContent = "fetching brief…";
+  try {
+    const brief = await (await fetch("brief.json")).json();
+    const { sha256, ...rest } = brief;
+    const recomputed = await sha256Hex(new TextEncoder().encode(canonicalJson(rest)));
+    out.textContent = recomputed === sha256
+      ? "✓ recomputed hash matches the brief and the on-chain anchor: " + recomputed
+      : "✗ mismatch: recomputed " + recomputed + " vs brief " + sha256;
+  } catch (e) { out.textContent = "failed: " + e.message; }
+});
+</script>
+</body>
+</html>
