@@ -1,0 +1,40 @@
+{
+  "name": "tailscout-verified",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "TailScout Verified — accountable Solana research agent on Concordium testnet (Agent Registry CIS-8004, x402 payments, on-chain audit trail)",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "setup:identity": "tsx src/01-identity.ts",
+    "setup:accounts": "tsx src/02-accounts.ts",
+    "setup:faucet": "tsx src/03-faucet.ts",
+    "registry:card": "tsx src/04-agent-card.ts",
+    "registry:cis8": "tsx src/05-cis8.ts",
+    "registry:register": "tsx src/06-register.ts",
+    "audit:anchor": "tsx src/07-audit-anchor.ts",
+    "verify:all": "tsx src/08-verify.ts",
+    "x402:server": "tsx x402/server.ts",
+    "x402:buy": "tsx x402/buy-brief.ts",
+    "x402:check": "tsc --noEmit -p x402/tsconfig.json"
+  },
+  "dependencies": {
+    "@concordium/web-sdk": "^12.1.0",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@x402/concordium": "^2.33.0",
+    "@x402/core": "^2.33.0",
+    "@x402/express": "^2.33.0",
+    "bip39": "^3.1.2",
+    "bs58": "^6.0.0",
+    "express": "^5.3.0",
+    "tweetnacl": "^1.0.3"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
