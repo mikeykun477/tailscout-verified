@@ -15,5 +15,22 @@
       "p": "0000000000000000000000000000000000000000000000000000000000000000"
     },
     "anchoredAt": "2026-12-08T01:07:04.782Z"
+  },
+  {
+    "briefId": "tailscout-2026-12-02-troll",
+    "sha256": "ef25f012905095ffd918b59d5f32f647c22495f8439ec52e0b3b8cb1b6368ce6",
+    "prev": "ef25f012905095ffd918b59d5f32f647c22495f8439ec52e0b3b8cb1b6368ce6",
+    "tx": "b239e5c39f2739d04e75a29adb2762b95cd9cac9154837b4c24da5da40f4d2f4",
+    "explorer": "https://ccdexplorer.io/testnet/transaction/b239e5c39f2739d04e75a29adb2762b95cd9cac9154837b4c24da5da40f4d2f4",
+    "sender": "3LM3nx8mT2T3csa6Q8wXoJxLQoWHBT8RxWU7N7dEfPZajuwwus",
+    "payload": {
+      "v": 1,
+      "a": "tailscout-verified",
+      "t": 1994,
+      "b": "tailscout-2026-12-02-troll",
+      "h": "ef25f012905095ffd918b59d5f32f647c22495f8439ec52e0b3b8cb1b6368ce6",
+      "p": "ef25f012905095ffd918b59d5f32f647c22495f8439ec52e0b3b8cb1b6368ce6"
+    },
+    "anchoredAt": "2026-12-08T01:19:56.713Z"
   }
 ]

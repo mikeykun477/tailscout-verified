@@ -33,7 +33,8 @@ Everything runs on Concordium **testnet** with test CCD from the faucet. No real
 | CIS-8 Solana binding (`solana:mainnet`, ed25519) | [7e4321d7…d1d](https://ccdexplorer.io/testnet/transaction/7e4321d70f58692977576014b4a60920a061a2383424b4438bef84d42d872d1d) · external-ref tx [19186c61…402](https://ccdexplorer.io/testnet/transaction/19186c617055636e046d51724bd19e63ec615f10566eeae5be71e8598b866402) |
 | On-chain agentWallet = merchant | [6cd3831b…39d](https://ccdexplorer.io/testnet/transaction/6cd3831b052407d38fd5fb2fc63cc96b71a5e6cce0bc51eccf7cf260fbfcb39d) |
 | x402 payment settled (1 CCD, sponsored) | [2aa669e1…8b2](https://ccdexplorer.io/testnet/transaction/2aa669e177ee820306ae63a909e4f8a171a9678d0968d153f4dd4e06ca0418b2) |
-| Brief hash anchored (RegisterData) | [71835bc1…58f](https://ccdexplorer.io/testnet/transaction/71835bc16dcde5afceda62081419c1dd1815b113493c28c1d72c63a68e0be58f) · brief SHA-256 `ef25f012…ce6` |
+| Badge-gated payment (buyer = token 1995) | [085804f7…d5b](https://ccdexplorer.io/testnet/transaction/085804f7ac09755bf37ddd0ae8ee63487f36e12b1af987eff95c7d077d7a2d5b) · unbadged buyer → `403 badge_required`, never charged |
+| Brief hash anchored (RegisterData) | [71835bc1…58f](https://ccdexplorer.io/testnet/transaction/71835bc16dcde5afceda62081419c1dd1815b113493c28c1d72c63a68e0be58f) · chain link [b239e5c3…2f4](https://ccdexplorer.io/testnet/transaction/b239e5c39f2739d04e75a29adb2762b95cd9cac9154837b4c24da5da40f4d2f4) · brief SHA-256 `ef25f012…ce6` |
 
 Accounts (testnet): owner `3QM86gAwJyEC9WSBv15oA4QNwzzC19bqVDy5QnEUGZocB3um3z` ·
 sponsor/facilitator `3nybGK1FR8YoJDXzdSm65ecRrkAdDxrEHX7hGqaQyE4WHLtQbE` ·
@@ -88,7 +89,9 @@ Registry scripts (each is idempotent-ish and prints explorer links): `src/01-ide
 are never printed.
 
 Demo page: https://mikeykun477.github.io/tailscout-verified/ (live badge check + in-browser hash
-recomputation).
+recomputation). Demo video (2:46, text overlay):
+https://mikeykun477.github.io/tailscout-verified/demo/tailscout-verified-demo.mp4
+(optional voiceover script: [`demo/VOICEOVER-SCRIPT.md`](demo/VOICEOVER-SCRIPT.md)).
 
 ## Path to production / mainnet
 

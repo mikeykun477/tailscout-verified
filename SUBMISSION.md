@@ -53,7 +53,8 @@ Underlying agent: https://github.com/mikeykun477/tailscout · https://mikeykun47
 
 ## 3. Demo video (≤3 min)
 
-[VIDEO LINK — to insert after recording]
+https://mikeykun477.github.io/tailscout-verified/demo/tailscout-verified-demo.mp4 (2:46, screen
+slides + text overlay, no AI voice; optional voiceover script in `demo/VOICEOVER-SCRIPT.md`)
 
 Script outline: (0:00) problem — agents need identity, payments, verifiable outputs; (0:20) live
 TailScout brief; (0:40) registry token 1994 + badge check `badge_valid: true`; (1:10) x402 flow —
@@ -68,7 +69,9 @@ hash in the browser, compare with the on-chain RegisterData payload; (2:30) main
 - Agent wallet set: https://ccdexplorer.io/testnet/transaction/6cd3831b052407d38fd5fb2fc63cc96b71a5e6cce0bc51eccf7cf260fbfcb39d
 - Card hash pinned: https://ccdexplorer.io/testnet/transaction/9d9b3b24d7e247e265f68fe99b69df682f83a451943c538a753a387766cdbdea
 - x402 payment (1 CCD, sponsored): https://ccdexplorer.io/testnet/transaction/2aa669e177ee820306ae63a909e4f8a171a9678d0968d153f4dd4e06ca0418b2
+- Badge-gated payment (buyer agent token 1995; unbadged buyer receives 403 and is never charged): https://ccdexplorer.io/testnet/transaction/085804f7ac09755bf37ddd0ae8ee63487f36e12b1af987eff95c7d077d7a2d5b
 - Audit anchor (RegisterData): https://ccdexplorer.io/testnet/transaction/71835bc16dcde5afceda62081419c1dd1815b113493c28c1d72c63a68e0be58f
+- Audit anchor chain link: https://ccdexplorer.io/testnet/transaction/b239e5c39f2739d04e75a29adb2762b95cd9cac9154837b4c24da5da40f4d2f4
 - Registry contracts: CIS-8004 https://ccdexplorer.io/testnet/contract/12802/0 · CIS-8 https://ccdexplorer.io/testnet/contract/12801/0
 - Owner account: https://ccdexplorer.io/testnet/account/3QM86gAwJyEC9WSBv15oA4QNwzzC19bqVDy5QnEUGZocB3um3z
 
